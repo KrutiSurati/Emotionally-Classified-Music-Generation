@@ -1,0 +1,6 @@
+torch
+transformers==4.46.3
+numpy
+scipy
+gradio==4.44.1
+soundfile

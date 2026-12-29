@@ -1,0 +1,25 @@
+{
+    "cnn_test_performance": {
+        "test_samples": 1067,
+        "valence_mae": 0.7524705529212952,
+        "arousal_mae": 0.7329003810882568
+    },
+    "musicgen_emotion_predictions": {
+        "happy_energetic": {
+            "valence": 5.44,
+            "arousal": 5.44
+        },
+        "sad_calm": {
+            "valence": 3.63,
+            "arousal": 3.37
+        },
+        "happy_calm": {
+            "valence": 4.05,
+            "arousal": 4.08
+        },
+        "sad_energetic": {
+            "valence": 4.17,
+            "arousal": 4.0
+        }
+    }
+}
